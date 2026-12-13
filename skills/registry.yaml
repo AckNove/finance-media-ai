@@ -1,0 +1,186 @@
+# Pinned Skill files. Methods stay separate from executable ToolRegistry providers.
+version: 1
+skills:
+  - name: accessible-explainer
+    path: ak/accessible-explainer/SKILL.md
+    sha256: 86f983f3ae7ed8a88dfe59eddde2ee5dd5480299044226a9a1e2564f7dac9668
+    version: '1'
+    source: local
+    license: Proprietary
+    agents: [financial_researcher, scriptwriter]
+    task_types: [research.analyze, content.script]
+    tools: []
+    dependencies: []
+  - name: investigative-storytelling
+    path: ak/investigative-storytelling/SKILL.md
+    sha256: 3a02c9f4fe9f961925e63ec6be7447598c83285ee6ded42027f727c09b8eb874
+    version: '1'
+    source: local
+    license: Proprietary
+    agents: [orchestrator, scriptwriter]
+    task_types: [research.synthesize, content.script]
+    tools: []
+    dependencies: []
+  - name: ak-signature
+    path: ak/ak-signature/SKILL.md
+    sha256: 0cbd1527a9bb2198ab4a21505f7fe0fbf46868ca4acc0530ed2c05565c1bea86
+    version: '1'
+    source: local
+    license: Proprietary
+    agents: [scriptwriter]
+    task_types: [content.script]
+    tools: []
+    dependencies: []
+  - name: pdf
+    path: vendor/anthropic/pdf/SKILL.md
+    sha256: 10f158ac9e24070fe88d7c31fbc3d2b515f2fb0b85baadc2838e2e2935ed9c9d
+    version: '2c5958e'
+    source: https://github.com/anthropics/skills
+    upstream_commit: 2c5958ecac7cee2b583967a2c4981d0f4a75c579
+    license: Apache-2.0
+    agents: [financial_researcher, football_researcher, industry_researcher, case_analyst]
+    task_types: [research.extract]
+    tools: [parse_pdf]
+    dependencies: [markitdown]
+  - name: xlsx
+    path: vendor/anthropic/xlsx/SKILL.md
+    sha256: 8ea4c55a2997dc8d2352eeb80c62ca40108ef68a52be377be26512c7d38ba40c
+    version: '2c5958e'
+    source: https://github.com/anthropics/skills
+    upstream_commit: 2c5958ecac7cee2b583967a2c4981d0f4a75c579
+    license: Apache-2.0
+    agents: [financial_researcher, football_researcher, industry_researcher, case_analyst]
+    task_types: [research.extract]
+    tools: [parse_xlsx]
+    dependencies: [markitdown]
+  - name: ak-topic-research
+    path: ak/ak-topic-research/SKILL.md
+    sha256: 41f10112e52efb8017353a04b34b31d6efda3442d96fdc60d6da0f2857d1b927
+    version: '1.0.0'
+    source: local
+    license: Proprietary
+    agents: [financial_researcher]
+    task_types: [topic.discover]
+    tools: [web_search, db_query, llm_complete]
+    dependencies: []
+
+  - name: ak-industry-research
+    path: ak/ak-industry-research/SKILL.md
+    sha256: 35b69d6cf98472491beeb7a5e2e1bcdd141f606e922b21328f924fabb72130f5
+    version: '1.0.0'
+    source: local
+    license: Proprietary
+    agents: [industry_researcher]
+    task_types: [research.analyze]
+    tools: [db_query, llm_complete]
+    dependencies: []
+
+  - name: ak-company-research
+    path: ak/ak-company-research/SKILL.md
+    sha256: 75d2b68620f59445b8a10fc6a815c98b2fcb5969943bbf420bcddbeb1f541f3f
+    version: '1.0.0'
+    source: local
+    license: Proprietary
+    agents: [case_analyst]
+    task_types: [research.analyze]
+    tools: [db_query, llm_complete]
+    dependencies: []
+
+  - name: ak-evidence-verification
+    path: ak/ak-evidence-verification/SKILL.md
+    sha256: cd4492ba8ac81beb61bd2aae02282aa7e97f139aaf188dcb6f99498dec4db367
+    version: '1.0.0'
+    source: local
+    license: Proprietary
+    agents: [financial_researcher]
+    task_types: [research.extract]
+    tools: [parse_pdf, parse_docx, parse_xlsx, db_query, db_write, llm_complete]
+    dependencies: []
+
+  - name: ak-business-analysis
+    path: ak/ak-business-analysis/SKILL.md
+    sha256: 3cd6b6a6152f0693f39aa2dc74c21643bc709c9e6b647d79e8f71eef007f9d39
+    version: '1.0.0'
+    source: local
+    license: Proprietary
+    agents: [financial_researcher]
+    task_types: [research.analyze]
+    tools: [db_query, llm_complete]
+    dependencies: []
+
+  - name: ak-storytelling
+    path: ak/ak-storytelling/SKILL.md
+    sha256: 2f57f30458dde421f0bdb98a8f8c52e8820d2cee25798eaa9d0656b096380ae6
+    version: '1.0.0'
+    source: local
+    license: Proprietary
+    agents: [orchestrator]
+    task_types: [research.synthesize]
+    tools: [db_query, db_write, llm_complete, handoff]
+    dependencies: []
+
+  - name: ak-scriptwriting
+    path: ak/ak-scriptwriting/SKILL.md
+    sha256: 896c6cf92445e78d5a3f49d2e28b4687af41f8e074982000f6ddf0a31d39a965
+    version: '1.0.0'
+    source: local
+    license: Proprietary
+    agents: [scriptwriter]
+    task_types: [content.script]
+    tools: [db_query, db_write, llm_complete, handoff]
+    dependencies: []
+
+  - name: ak-visual-storytelling
+    path: ak/ak-visual-storytelling/SKILL.md
+    sha256: 8d2c9c6eaa363d7ab7ee6b73770784092040205ec3df477d2e2e44855928c27e
+    version: '1.0.0'
+    source: local
+    license: Proprietary
+    agents: [visual_designer]
+    task_types: [content.visual]
+    tools: [db_query, db_write, llm_complete]
+    dependencies: []
+
+  - name: ak-motion-graphics
+    path: ak/ak-motion-graphics/SKILL.md
+    sha256: 75856cedadbc53a9461ce262633332d5d07fa268303604d2a5087f2c3a365754
+    version: '1.0.0'
+    source: local
+    license: Proprietary
+    agents: [visual_designer]
+    task_types: [content.visual]
+    tools: [db_query, db_write, llm_complete]
+    dependencies: []
+
+  - name: ak-storyboard
+    path: ak/ak-storyboard/SKILL.md
+    sha256: 55db5a4fab6463a9737aa2e3fd454366774ea4a163f2778e5b1a715649ad154f
+    version: '1.0.0'
+    source: local
+    license: Proprietary
+    agents: [visual_designer]
+    task_types: [content.visual]
+    tools: [db_query, db_write, llm_complete]
+    dependencies: []
+
+  - name: ak-video-qc
+    path: ak/ak-video-qc/SKILL.md
+    sha256: 694c7c61c2cbcc8b8f0a1da5da08a77583764c55081d8bddde6116ff0c4e38f1
+    version: '1.0.0'
+    source: local
+    license: Proprietary
+    agents: [video_producer]
+    task_types: [content.produce]
+    tools: [db_query, db_write, task_update]
+    dependencies: []
+
+  - name: ak-content-orchestrator
+    path: ak/ak-content-orchestrator/SKILL.md
+    sha256: 16255eacf39a134439611c9a5725bb266fb4175a8780680261364a70f33e28a2
+    version: '1.0.0'
+    source: local
+    license: Proprietary
+    agents: [orchestrator]
+    task_types: [research.plan]
+    tools: [db_query, llm_complete, task_update, handoff]
+    dependencies: []
